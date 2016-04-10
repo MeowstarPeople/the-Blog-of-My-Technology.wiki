@@ -5,6 +5,7 @@
 
 **# 如何改进？**
 * 使用Java注解，开发者可以指示他们的意图，并让Androidannotations在编译时生成样板代码。
+
 **## 下一步**
 * Convinced? [Get started!](https://github.com/excilys/androidannotations/wiki/Configuration)
 * Curious? [Read how it works](https://github.com/excilys/androidannotations/wiki/HowItWorks)
